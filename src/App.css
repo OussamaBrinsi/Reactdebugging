@@ -1,0 +1,79 @@
+/* =========================================================================== */
+/* APPLICATION STYLES - WORKING CORRECTLY */
+/* =========================================================================== */
+
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.user-profile, .product-list {
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.user-card, .product-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 5px;
+  display: inline-block;
+  width: 200px;
+}
+
+/* =========================================================================== */
+/* User status styling - WORKING CORRECTLY */
+/* =========================================================================== */
+.user-card.active {
+  background-color: #e8f5e8;
+  border-color: #4caf50;
+}
+
+.user-card.inactive {
+  background-color: #ffeaea;
+  border-color: #f44336;
+}
+
+/* =========================================================================== */
+/* Filter controls styling - WORKING CORRECTLY */
+/* =========================================================================== */
+.filter-controls button {
+  margin: 5px;
+  padding: 8px 16px;
+  border: 1px solid #007bff;
+  background-color: white;
+  color: #007bff;
+  cursor: pointer;
+}
+
+.filter-controls button.active {
+  background-color: #007bff;
+  color: white;
+}
+
+/* =========================================================================== */
+/* Product status styling - WORKING CORRECTLY */
+/* =========================================================================== */
+.status.in-stock {
+  color: green;
+  font-weight: bold;
+}
+
+.status.out-of-stock {
+  color: red;
+  font-weight: bold;
+}
+
+.products-grid, .users-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
